@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">World Map</string>
+    <string name="tab_map">Карта</string>
+    <string name="tab_search">Поиск</string>
+    <string name="tab_routes">Маршруты</string>
+    <string name="tab_bookmarks">Закладки</string>
+    <string name="tab_settings">Настройки</string>
+    <string name="search_hint">Поиск места...</string>
+    <string name="my_location">Моё местоположение</string>
+    <string name="route_from">Откуда</string>
+    <string name="route_to">Куда</string>
+    <string name="build_route">Построить маршрут</string>
+    <string name="add_marker">Добавить метку</string>
+    <string name="marker_title">Название</string>
+    <string name="marker_description">Описание</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="offline_maps">Оффлайн-карты</string>
+    <string name="download_region">Скачать регион</string>
+    <string name="map_style">Стиль карты</string>
+    <string name="clear_cache">Очистить кэш</string>
+    <string name="units">Единицы измерения</string>
+    <string name="km">Километры</string>
+    <string name="miles">Мили</string>
+    <string name="no_bookmarks">Нет сохранённых меток</string>
+    <string name="no_results">Ничего не найдено</string>
+    <string name="location_permission_required">Для определения местоположения нужно разрешение</string>
+    <string name="driving">Авто</string>
+    <string name="walking">Пешком</string>
+    <string name="cycling">Велосипед</string>
+    <string name="satellite">Спутник</string>
+    <string name="hybrid">Гибрид</string>
+    <string name="topo">Рельеф</string>
+    <string name="standard">Стандартная</string>
+    <string name="start_navigation">Начать навигацию</string>
+    <string name="stop_navigation">Остановить навигацию</string>
+    <string name="off_route">Вы отклонились от маршрута</string>
+    <string name="remaining_distance">Оставшееся расстояние</string>
+    <string name="remaining_time">Оставшееся время</string>
+    <string name="speed">Скорость</string>
+    <string name="nearby_pois">Объекты рядом</string>
+    <string name="route_to_poi">Маршрут сюда</string>
+    <string name="poi_info">Информация об объекте</string>
+</resources>
